@@ -54,5 +54,4 @@ Berikut contoh hasil tampilan formulir setelah diisi dan berhasil divalidasi:
 
 ---
 
-© 2025 - Proyek Validasi Formulir Mahasiswa  
-Dibuat untuk tujuan pembelajaran dasar pengembangan web.
+
